@@ -1,0 +1,40 @@
+.about {
+    background: #111;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 5%;
+}
+
+.about-image img {
+    width: 450px;
+    border-radius: 15px;
+    border: 3px solid #ffd000;
+}
+
+.about-content h4 {
+    color: #ffd000;
+}
+
+.about-content h1 {
+    font-size: 40px;
+}
+
+.about-content h1 span {
+    color: #ffd000;
+}
+
+.about-content p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.about-content button {
+    background: #ffd000;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
